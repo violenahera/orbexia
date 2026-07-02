@@ -1,0 +1,13 @@
+node_modules/
+dist/
+
+.agents/
+.playwright-mcp/
+
+*.log
+vite.log
+vite.err.log
+
+.env
+.env.*
+!.env.example
